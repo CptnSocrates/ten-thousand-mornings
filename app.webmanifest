@@ -1,0 +1,40 @@
+{
+ "id": "./",
+ "name": "Ten Thousand Mornings",
+ "short_name": "Mornings",
+ "description": "Your real runs, lifts, books and meals build a city and bring down a giant.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#0b1018",
+ "theme_color": "#0b1018",
+ "categories": [
+  "games",
+  "fitness"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": []
+}
