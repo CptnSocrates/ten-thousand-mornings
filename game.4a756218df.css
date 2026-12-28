@@ -223,7 +223,7 @@ body.fg .ch-hud__interact,body.fg .ch-hud__today{visibility:hidden}
 textarea{font:inherit;width:100%;padding:10px;border:1px solid #6d7066;border-radius:5px;background:#101317;color:var(--ink);resize:vertical}
 #live{display:none;position:fixed;z-index:25;left:0;right:0;bottom:0;max-width:36rem;margin:auto;padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));background:#111318f2;border-top:1px solid var(--line)}body.live #live{display:block}
 #live .lr{display:flex;gap:8px;align-items:center;justify-content:space-between}#live .lr>*{flex:none}#live .lr b{flex:1;color:#ead7a9;font-weight:600}#live button{flex:1!important;border:1px solid #6d70665f;border-radius:5px;background:#1e2226;color:#e0d4b4;min-height:46px;font-weight:600}#live .mn{border-color:#b5a370;background:#292a22}
-#lvt{font-size:2.6rem;font-weight:650;line-height:1.15;font-variant-numeric:tabular-nums}#lvm{min-height:4.4em;color:#d9d4c8;margin:8px 0}#lvm.g{color:#a6e0c4}#lvm.y{color:#ead7a9}#lvd{width:96px;text-align:center}#lvc{color:var(--soft);font-variant-numeric:tabular-nums}
+#lvt{font-size:2.6rem;font-weight:650;line-height:1.15;font-variant-numeric:tabular-nums}#lvm{min-height:4.4em;color:#d9d4c8;margin:8px 0}#lvm.g{color:#a6e0c4}#lvm.y{color:#ead7a9}#lvd,#lvn{width:96px;text-align:center}#lvc{color:var(--soft);font-variant-numeric:tabular-nums}
 body.live .ch-hud__bottom,body.live .ch-hud__interact,body.live .ch-hud__today,body.live .st{display:none!important}
 #spoils{position:fixed;z-index:26;left:12px;right:12px;top:calc(112px + env(safe-area-inset-top,0px));max-width:340px;margin:auto;padding:12px 14px 9px;background:#14171df2;border:1px solid #d0b77c66;border-radius:10px;box-shadow:0 10px 30px #000a;color:var(--ink);opacity:0;transform:translateY(-12px) scale(.97);pointer-events:none;transition:opacity .25s,transform .25s;-webkit-user-select:none;user-select:none}
 #spoils.on{opacity:1;transform:none;pointer-events:auto}body.live #spoils{display:none}
@@ -303,3 +303,20 @@ html{background:#0b1018;-webkit-text-size-adjust:100%;touch-action:manipulation}
 #upd{bottom:calc(72px + env(safe-area-inset-bottom,0px))}#use{bottom:calc(78px + env(safe-area-inset-bottom,0px))}#stick{bottom:calc(128px + env(safe-area-inset-bottom,0px));width:104px;height:104px}}
 @media(orientation:landscape) and (max-height:560px) and (max-width:780px){.ch-hud__action .ch-hud__label{display:none}}
 @media(prefers-reduced-motion:reduce){#boot,#boot i{transition:none}}
+/* iOS 26 sizes an installed app short by the status bar unless the page is as tall as the screen (WebKit 301108). Nothing on the root may clip it */
+html.pwa{min-height:min(100lvh,calc(100% + env(safe-area-inset-top,0px)));overflow:visible}html.pwa body{overflow:visible}
+/* phones held upright: a slim next step bar above the log, one-line names, and roomier buttons */
+@media(max-width:699px) and (orientation:portrait){
+.ch-hud{--pb:max(10px,calc(var(--ch-safe-bottom) - 8px));--bh:calc(212px + var(--pb))}
+.ch-hud__top{min-height:0;padding-top:calc(4px + var(--ch-safe-top));padding-bottom:20px}.ch-hud__location{margin-bottom:8px}
+.ch-hud__info{grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:8px}.ch-hud__crest{width:38px;height:38px}.ch-hud__objective{padding-left:9px}
+.ch-hud__class{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ch-hud__level{margin-top:4px}.ch-hud__meter,.ch-hud__objective .ch-hud__hp{height:5px;border-radius:3px}.ch-hud__objective strong{font-size:12px}
+.ch-hud__bottom{padding-top:8px;padding-bottom:var(--pb)}
+.ch-hud__log{padding:4px 0 8px;gap:8px}.ch-hud__actions{gap:7px;margin-bottom:12px}.ch-hud__action{height:70px;gap:6px;border-radius:8px}
+.ch-hud__action svg{width:29px;height:29px}.ch-hud__nav{padding-top:7px}.ch-hud__nav button{height:50px;flex-direction:column;gap:4px;font-size:12px}.ch-hud__nav svg{width:21px;height:21px}
+.ch-hud__today.nx2{left:12px;right:12px;max-width:none;bottom:var(--bh);min-height:46px;padding:6px 32px 6px 12px;display:flex;align-items:center;gap:12px;border-radius:8px}
+.ch-hud__today.nx2 b{flex:none;flex-direction:column;align-items:flex-start;gap:4px;font-size:10.5px;letter-spacing:.06em}.ch-hud__today.nx2 b i:first-child{margin-left:0}.ch-hud__today.nx2 b span{display:flex}
+.ch-hud__today.nx2 strong{flex:1;min-width:0;margin:0;font-size:15px;line-height:1.2;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.ch-hud__today.nx2 small{display:none}
+.ch-hud__interact{bottom:calc(var(--bh) + 56px);border-radius:8px}
+#use{bottom:calc(316px + env(safe-area-inset-bottom,0px))}#stick{bottom:calc(276px + env(safe-area-inset-bottom,0px))}#tut{padding-bottom:calc(272px + env(safe-area-inset-bottom,0px))}#upd{bottom:calc(272px + env(safe-area-inset-bottom,0px))}
+}
