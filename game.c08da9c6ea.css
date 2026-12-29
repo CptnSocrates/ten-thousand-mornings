@@ -419,3 +419,7 @@ body.cine .ch-hud,body.cine #labels,body.cine #use,body.cine #stick,body.cine #u
 .sp-tale{margin:9px 0 0;line-height:1.45}
 body.on #spoils{z-index:34}
 #spoils.tl{top:calc(20px + env(safe-area-inset-top,0px));max-width:430px;max-height:calc(100% - 40px);overflow-y:auto;padding:18px 18px 12px;font-size:1.02rem;background:radial-gradient(130% 90% at 50% 0%,#241915,#0d0a09)}
+
+/* fen */
+.fb_{height:6px;border-radius:3px;background:#ffffff1c;overflow:hidden;margin:8px 0 6px}
+.fb_ u{display:block;height:100%;background:#7fbf9a}
