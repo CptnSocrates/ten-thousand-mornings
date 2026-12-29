@@ -402,3 +402,20 @@ body.cine .ch-hud,body.cine #labels,body.cine #use,body.cine #stick,body.cine #u
 @keyframes qbob{50%{transform:translateY(-5px)}}
 @media (prefers-reduced-motion:reduce){.lb.tk[data-q]::before{animation:none}}
 .lb.bub button{display:block;width:100%;margin:8px 0 0;min-height:44px;padding:6px 10px;font-size:.9rem;text-align:left}
+
+/* people */
+.tale .tk_{display:block;color:#d0b77c;font-size:.8rem;margin-bottom:2px}
+.tale p{line-height:1.45}
+.task{display:flex;justify-content:space-between;gap:12px;margin-top:10px}
+.task span{flex:none;color:var(--soft)}
+.tale .bar,.rep .bar{height:6px;border-radius:3px;background:#ffffff1c;overflow:hidden;margin:6px 0 8px}
+.tale .bar u,.rep .bar u{display:block;height:100%;background:#c5ae72}
+.tale small.gold{display:block}
+.rep{margin:4px 0 12px}
+.rep>small{display:block;color:var(--soft);line-height:1.4}
+.past{margin-top:10px;border-top:1px solid #ffffff14;padding-top:4px}
+.past summary{min-height:44px;display:flex;align-items:center;color:var(--soft);cursor:pointer}
+.past b{display:block;margin-top:8px;color:#d0b77c;font-weight:600}
+.sp-tale{margin:9px 0 0;line-height:1.45}
+body.on #spoils{z-index:34}
+#spoils.tl{top:calc(20px + env(safe-area-inset-top,0px));max-width:430px;max-height:calc(100% - 40px);overflow-y:auto;padding:18px 18px 12px;font-size:1.02rem;background:radial-gradient(130% 90% at 50% 0%,#241915,#0d0a09)}
