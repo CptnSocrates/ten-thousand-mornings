@@ -466,3 +466,13 @@ body.on #obj,body.fg #obj,body.tk #obj,body.cf #obj,body.live #obj,body.cine #ob
 .shf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.shf span{padding:5px 9px;border:1px solid #6f6243;border-radius:5px;font-size:.86rem;color:var(--ink);background:#ffffff0a}.shf .no{color:#8d8878;border-style:dashed;border-color:#4b4639;background:none}
 #win .chips.seg{display:grid;grid-template-columns:repeat(3,1fr);margin-right:52px}
 #dlg input{width:100%;min-height:46px;margin:0 0 10px;padding:8px 12px;font:600 1.05rem system-ui,sans-serif;color:#ece4cf;background:#0d0b0a;border:1px solid #8a6a45;border-radius:8px}
+#yday{position:fixed;z-index:50;left:0;right:0;top:calc(70px + env(safe-area-inset-top,0px));display:flex;justify-content:center;padding:0 14px;pointer-events:none}
+#yday .tc{pointer-events:auto;max-width:360px;width:100%;background:#14171df7;border:1px solid #d0b77c88;border-radius:10px;padding:14px 16px 10px;box-shadow:0 10px 30px #000c;color:var(--ink);opacity:0;transform:translateY(-10px);transition:opacity .25s,transform .25s}
+#yday.on .tc{opacity:1;transform:none}
+#yday .yk{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#a7aea8;margin-bottom:2px}
+#yday h2{margin:0 0 6px;font-size:1.15rem;color:#ead7a9;font-family:inherit}
+#yday p{margin:0 0 12px;font-size:.95rem;color:#d3cdbd;line-height:1.45}
+#yday .yb{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#yday button{min-height:44px;padding:0 10px;border-radius:6px;border:1px solid #d0b77c88;background:#2a2417;color:#f1e6c8;font-weight:600;margin:0}
+#yday button.sk{display:block;width:100%;margin-top:6px;background:none;border-color:transparent;color:#a7aea8;font-weight:400;min-height:40px}
+@media(prefers-reduced-motion:reduce){#yday .tc{transition:none}}
