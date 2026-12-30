@@ -459,3 +459,10 @@ body.sc .ch-hud,body.sc #labels,body.sc #use,body.sc #stick,body.sc #upd,body.sc
 @media(max-width:699px) and (orientation:portrait){#obj{top:calc(112px + env(safe-area-inset-top,0px))}}
 body.on #obj,body.fg #obj,body.tk #obj,body.cf #obj,body.live #obj,body.cine #obj,body.flat #obj{display:none}
 @media (prefers-reduced-motion:reduce){#scn,#scn p,#obj.nw{animation:none}}
+
+.pk{margin:10px 0 0;padding:8px 11px;border-left:2px solid #8a7a55;background:#ffffff08;text-align:left}
+.pk small{color:#b9ad8d;font-size:.78rem}.pk p{margin:1px 0 0;font-size:.92rem;line-height:1.35;color:var(--ink)}
+.pk.rr_{border-color:#ffd23c;background:#ffd23c14}.pk.rr_ strong{display:block;color:#ffe08a}.pk.rr_ small{color:#ffd98a}
+.shf{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.shf span{padding:5px 9px;border:1px solid #6f6243;border-radius:5px;font-size:.86rem;color:var(--ink);background:#ffffff0a}.shf .no{color:#8d8878;border-style:dashed;border-color:#4b4639;background:none}
+#win .chips.seg{display:grid;grid-template-columns:repeat(3,1fr);margin-right:52px}
+#dlg input{width:100%;min-height:46px;margin:0 0 10px;padding:8px 12px;font:600 1.05rem system-ui,sans-serif;color:#ece4cf;background:#0d0b0a;border:1px solid #8a6a45;border-radius:8px}
